@@ -31,7 +31,7 @@ if (LANG === 'en') ob_start('i18n_filter');
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="<?= BASE ?>/assets/css/main.css?v=40">
+<link rel="stylesheet" href="<?= BASE ?>/assets/css/main.css?v=41">
 <script type="application/ld+json">
 <?= json_encode([
   '@context'=>'https://schema.org','@type'=>'LocalBusiness','name'=>'TRA-YA','url'=>SITE_URL,

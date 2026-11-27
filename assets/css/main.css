@@ -721,3 +721,11 @@ h3{font-size:1.5rem;letter-spacing:-.02em}
 
 .fields-track{color:rgba(255,255,255,.2);-webkit-text-stroke:0}
 .case-num{-webkit-text-stroke:0;color:rgba(255,255,255,.22)}
+
+/* mobil: menšie hero sekcie */
+@media(max-width:900px){
+  .hero{min-height:70svh}
+  .coll-hero{min-height:min(60svh,520px)}
+  .about-hero{min-height:min(60svh,520px)}
+  .contact-hero{min-height:min(50svh,440px)}
+}
