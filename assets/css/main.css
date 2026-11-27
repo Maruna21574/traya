@@ -66,7 +66,7 @@ h3{font-size:1.5rem;letter-spacing:-.02em}
 .link-arrow:hover{color:var(--or)}
 
 /* ---------- HERO: záber na pozadí (strieda sa ako video) ---------- */
-.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:calc(var(--hh) + 2rem) 0 0;overflow:hidden;background:#070707}
+.hero{position:relative;min-height:70svh;display:flex;flex-direction:column;justify-content:flex-end;padding:calc(var(--hh) + 2rem) 0 0;overflow:hidden;background:#070707}
 .hero-bg{position:absolute;inset:0;z-index:0}
 .hero-bg::after{content:"";position:absolute;inset:0;background:
   linear-gradient(90deg,rgba(7,7,7,.9) 0%,rgba(7,7,7,.55) 50%,rgba(7,7,7,.12) 100%),
