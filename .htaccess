@@ -1,0 +1,63 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# jednotná adresa: https + www
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1) [NC]
+RewriteRule ^ https://www.tra-ya.sk%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} ^tra-ya\.sk$ [NC]
+RewriteRule ^ https://www.tra-ya.sk%{REQUEST_URI} [L,R=301]
+
+# anglická verzia (/en/...)
+RewriteRule ^en/?$ index.php?lang=en [L,QSA]
+RewriteRule ^en/about/?$ o-nas.php?lang=en [L,QSA]
+RewriteRule ^en/services/?$ sluzby.php?lang=en [L,QSA]
+RewriteRule ^en/partners/?$ spolupraca.php?lang=en [L,QSA]
+RewriteRule ^en/contact/?$ kontakt.php?lang=en [L,QSA]
+
+# stará URL /domov -> /
+RewriteRule ^domov/?$ / [L,R=301]
+# starý tvar .php -> bez prípony
+RewriteCond %{THE_REQUEST} \s/+([^\s?]+)\.php[\s?] [NC]
+RewriteCond %{REQUEST_URI} !^/includes/
+RewriteRule ^(.+)\.php$ /$1 [L,R=301]
+# /index -> /
+RewriteRule ^index/?$ / [L,R=301]
+
+# čisté URL
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+?)/?$ $1.php [L]
+</IfModule>
+
+# súkromné súbory
+<IfModule mod_rewrite.c>
+RewriteRule ^includes/ - [F,L]
+</IfModule>
+
+# kompresia
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/json image/svg+xml
+</IfModule>
+
+# cache statických súborov
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/png "access plus 1 year"
+ExpiresByType image/jpeg "access plus 1 year"
+ExpiresByType image/webp "access plus 1 year"
+ExpiresByType text/css "access plus 1 month"
+ExpiresByType application/javascript "access plus 1 month"
+ExpiresByType text/javascript "access plus 1 month"
+</IfModule>
+
+# bezpečnostné hlavičky
+<IfModule mod_headers.c>
+Header set X-Content-Type-Options "nosniff"
+Header set X-Frame-Options "SAMEORIGIN"
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

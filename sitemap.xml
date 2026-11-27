@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://www.tra-ya.sk/</loc><xhtml:link rel="alternate" hreflang="sk" href="https://www.tra-ya.sk/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.tra-ya.sk/en/"/></url>
+<url><loc>https://www.tra-ya.sk/en/</loc><xhtml:link rel="alternate" hreflang="sk" href="https://www.tra-ya.sk/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.tra-ya.sk/en/"/></url>
+<url><loc>https://www.tra-ya.sk/o-nas</loc><xhtml:link rel="alternate" hreflang="sk" href="https://www.tra-ya.sk/o-nas"/><xhtml:link rel="alternate" hreflang="en" href="https://www.tra-ya.sk/en/about"/></url>
+<url><loc>https://www.tra-ya.sk/en/about</loc><xhtml:link rel="alternate" hreflang="sk" href="https://www.tra-ya.sk/o-nas"/><xhtml:link rel="alternate" hreflang="en" href="https://www.tra-ya.sk/en/about"/></url>
+<url><loc>https://www.tra-ya.sk/sluzby</loc><xhtml:link rel="alternate" hreflang="sk" href="https://www.tra-ya.sk/sluzby"/><xhtml:link rel="alternate" hreflang="en" href="https://www.tra-ya.sk/en/services"/></url>
+<url><loc>https://www.tra-ya.sk/en/services</loc><xhtml:link rel="alternate" hreflang="sk" href="https://www.tra-ya.sk/sluzby"/><xhtml:link rel="alternate" hreflang="en" href="https://www.tra-ya.sk/en/services"/></url>
+<url><loc>https://www.tra-ya.sk/spolupraca</loc><xhtml:link rel="alternate" hreflang="sk" href="https://www.tra-ya.sk/spolupraca"/><xhtml:link rel="alternate" hreflang="en" href="https://www.tra-ya.sk/en/partners"/></url>
+<url><loc>https://www.tra-ya.sk/en/partners</loc><xhtml:link rel="alternate" hreflang="sk" href="https://www.tra-ya.sk/spolupraca"/><xhtml:link rel="alternate" hreflang="en" href="https://www.tra-ya.sk/en/partners"/></url>
+<url><loc>https://www.tra-ya.sk/kontakt</loc><xhtml:link rel="alternate" hreflang="sk" href="https://www.tra-ya.sk/kontakt"/><xhtml:link rel="alternate" hreflang="en" href="https://www.tra-ya.sk/en/contact"/></url>
+<url><loc>https://www.tra-ya.sk/en/contact</loc><xhtml:link rel="alternate" hreflang="sk" href="https://www.tra-ya.sk/kontakt"/><xhtml:link rel="alternate" hreflang="en" href="https://www.tra-ya.sk/en/contact"/></url>
+</urlset>
