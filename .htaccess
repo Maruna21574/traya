@@ -5,8 +5,8 @@ DirectoryIndex index.php
 RewriteEngine On
 
 # jednotná adresa: https + www
+RewriteCond %{HTTP_HOST} ^(www\.)?tra-ya\.sk$ [NC]
 RewriteCond %{HTTPS} !=on
-RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1) [NC]
 RewriteRule ^ https://www.tra-ya.sk%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^tra-ya\.sk$ [NC]
 RewriteRule ^ https://www.tra-ya.sk%{REQUEST_URI} [L,R=301]

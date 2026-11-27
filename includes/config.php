@@ -3,7 +3,11 @@
 $__b = rtrim(str_replace(chr(92), '/', dirname($_SERVER['SCRIPT_NAME'] ?? '')), '/');
 define('BASE', $__b === '.' ? '' : $__b);
 const SITE_NAME   = 'TRA-YA';
-const SITE_URL    = 'https://www.tra-ya.sk';
+// na testovacej doméne (*.clicki.sk) sa použije jej adresa a web sa zakáže indexovať
+$__h = strtolower($_SERVER['HTTP_HOST'] ?? '');
+$__test = (bool)preg_match('/(^|\.)clicki\.sk$/', $__h);
+define('SITE_URL', $__test ? 'https://' . $__h : 'https://www.tra-ya.sk');
+if ($__test && !headers_sent()) header('X-Robots-Tag: noindex, nofollow');
 const SITE_EMAIL  = 'info@tra-ya.sk'; // sem chodia správy z kontaktného formulára
 const PHONE_1     = '+421 907 300 132';
 const PHONE_2     = '+421 915 611 903';
